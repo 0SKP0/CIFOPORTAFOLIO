@@ -1,0 +1,165 @@
+
+1. 
+ Convierte grados Celsius a Fahrenheit.
+
+
+void main() {
+  
+  double gradosC = 232;
+  double gradosF = (gradosC * 9 / 5)+ 32 ;
+  print('$gradosCºc es igual a $gradosFºf');
+  }
+
+2. 
+Calcula la media de tres notas decimales.
+
+void main() {
+  
+  double nota1 = 7;
+  double nota2 = 8;
+  double nota3 = 4;
+  double media = (nota1 + nota2 + nota3)/3;
+ 
+  
+  print('Tu nota promedio basada en tus anteriores notas: $nota1,$nota2,$nota3 es de $media');
+  }
+
+3.
+	Dado un número de segundos, conviértelo en minutos y segundos..
+
+void main() {
+ 
+   int timeS = 3600;
+  double hours = timeS / 3600;
+  String hoursFormat = hours.toStringAsFixed(2); ///Aqui uso el método para reducir los decimales del resultado.
+   double minuts = timeS/60;
+  String minutsFormat = minuts.toStringAsFixed(2);
+  print ('Estos $timeS segundos, son  $minutsFormat minutos y $hoursFormat horas'); }
+
+
+4.
+	Comprueba si un número es divisible por 5 y por 2 al mismo tiempo. 
+
+void main() {
+ 
+   double x = 10;
+ 
+  if (x % 2 == 0 && x % 5 == 0){
+    print('$x es divible entre 2 y 5 ');
+    
+  }
+  
+}
+
+
+5.Declara una lista de nombres y comprueba si contiene “Anaˮ. 
+
+void main() {
+  
+ 
+ List<String> nombres= ["David","Julian","Ana","Daniela"];
+ String nameToFind = "Ana";
+ 
+  if (nombres.contains(nameToFind)){
+    print("La lista contiene $nameToFind");
+  }
+  else {
+    print('La lista no contiene a $nameToFind');
+  }
+  
+}
+
+6. 
+	Crea un Set de números e imprime el resultado después de intentar añadir un duplicado
+
+void main() {
+  
+  
+ Set<int> nums = {1,2,3,4,5,6,7};
+  
+ print(nums);
+  
+ bool try1 = nums.add(8);
+ bool try2 = nums.add(7);
+ print('Se pudo agregar los elementos a el set?: $try1, $try2');
+ print(nums);
+  
+}
+
+7. Si un Map contiene la clave "password", imprime “Acceso restringidoˮ, si no, imprime “Acceso libreˮ. 
+
+void main() {
+  
+
+Map<String, dynamic> user1 = {
+  'user': 'skpDev',
+  'password': 'freeRoom',
+  'level': 'comander'
+ };
+  
+
+  if (user1.containsKey('password')){
+    print('Acceso restringido');
+  }else {
+    print('Acceso libre');
+  }
+     
+}
+
+8. Divide 11 entre 2 mostrando el resultado real y el entero
+
+void main() {
+  int num1 = 11;
+  int num2 = 2;
+  
+  // División real 
+  double divReal = num1 / num2;
+  
+  // División entera 
+  int divEntera = num1 ~/ num2;
+  
+  print('=== DIVISIÓN DE 11 ENTRE 2 ===');
+  print('Resultado real: $divReal');
+  print('Resultado entero: $divEntera');
+  print('Operador real (/): ${num1 / num2}');
+  print('Operador entero (~/): ${num1 ~/ num2}');
+}
+
+
+9. 
+	 Suma 0.1 + 0.2 y compáralo con 0.3.
+
+void main() {
+  
+  double num1 = 0.1;
+  double num2 = 0.2;
+  double suma = num1 + num2; 
+  bool comparacion = suma >= 0.3;
+  
+  print(comparacion); 
+}
+
+
+
+10. 
+	Calcula el promedio de 3 notas y muestra si aprueba (>=5) o suspende
+
+void main() {
+  
+  
+  ///Calcula el promedio de 3 notas y muestra si aprueba (≥5) o suspende4
+  
+  String name = "David";
+  double nota1= 8.6;
+  double nota2= 3.4;
+  double nota3= 4.5;
+  double media = (nota1+nota2+nota3)/3;
+  String mediaFormate = media.toStringAsFixed(2);
+  
+  if (media >= 5){
+    print("El estudiante $name aprueba con una nota de: $mediaFormate");
+  } else {
+    print("El estudiante $name reprueba con una nota de: $mediaFormate");
+  }
+  
+}
